@@ -218,10 +218,6 @@ Healix-main/
 - Clinician verification is a human administrative process; the application does not query official registration databases.
 - This academic application is not production-ready for real patient records. A real deployment needs an independent security/privacy assessment, HTTPS, CSRF strategy appropriate to deployment, persistent distributed rate limiting, secure secret storage, backup/restore drills, audit retention controls, incident response, clinical governance and applicable Indian data-protection/regulatory review.
 
-## Contributors
-
-Add all team members and their actual contributions before submission.
-
 ---
 
 **Healix — Healthcare organisation with people at the centre.**
